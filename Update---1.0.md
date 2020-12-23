@@ -1,4 +1,4 @@
-Welcome to first version of dDrops!
+Welcome to the first version of dDrops!
 
 Added:
 - Loading drops from config
