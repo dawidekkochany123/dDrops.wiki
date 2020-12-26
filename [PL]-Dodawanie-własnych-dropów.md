@@ -12,3 +12,17 @@ Każdy drop **musi** mieć 8 atrybutów:
 - **exp** - doświadczenie, które otrzyma gracz
 - **dExp** - doświadczenie, które otrzyma gracz (poziomy pluginu, można je zobaczyć w Statystykach).
 
+Przykładowy config:
+```
+drops:
+  IRON_INGOT:
+    id: 1
+    amount: 1
+    chance: 50.0
+    name: 'Zelazo'
+    minY: 0
+    maxY: 255
+    exp: 10
+    dExp: 15
+```
+**UWAGA: Każdy przedmiot musi zostać zapisany WIELKIMI LITERAMI!**
